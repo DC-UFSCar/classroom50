@@ -348,7 +348,7 @@
     },
     {
       "slug": "riscv-pipeline-bench",
-      "name": "Lab 12 RISC-V pipeline benchmark",
+      "name": "Lab 12 RISC-V Pipeline Benchmark",
       "mode": "team",
       "autograder": "default",
       "feedback_pr": true,
