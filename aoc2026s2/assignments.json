@@ -345,6 +345,26 @@
           "points": 3
         }
       ]
+    },
+    {
+      "slug": "riscv-pipeline-bench",
+      "name": "Lab 12 RISC-V pipeline benchmark",
+      "mode": "team",
+      "autograder": "default",
+      "feedback_pr": true,
+      "no_autograder": true,
+      "due": "2026-12-19T02:59:00Z",
+      "due_meta": {
+        "input": "2026-12-18T23:59:00",
+        "zone": "America/Sao_Paulo",
+        "offset": "-03:00",
+        "source": "auto-detected"
+      },
+      "max_group_size": 3,
+      "team_formation": "student",
+      "grading": {
+        "mode": "off"
+      }
     }
   ]
 }
