@@ -926,6 +926,7 @@
         {
           "slug": "classroom50-group-b6ae7e8123643f15-14",
           "id": 20976050,
+          "name": "Bancada A2B",
           "members": [
             "gabrielhenrique-c",
             "pmendes5"
@@ -961,6 +962,15 @@
             "arthurdfd",
             "jp-paschoal",
             "MiguelLandi"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-18",
+          "id": 21109558,
+          "name": "Bancada B3B",
+          "members": [
+            "henriqueastafieff-ufscar"
           ],
           "formation": "student"
         }
