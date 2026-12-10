@@ -781,6 +781,190 @@
           "formation": "student"
         }
       ]
+    },
+    "riscv-pipeline": {
+      "teams": [
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-1",
+          "id": 20886437,
+          "name": "Bancada A1A",
+          "members": [
+            "CalvinOgata",
+            "Pedro-Junqueira",
+            "Tho-hen",
+            "GabiVF"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-2",
+          "id": 20886450,
+          "name": "Bancada A5A",
+          "members": [
+            "ggcisabela",
+            "Beatriz-Kwok",
+            "felipebp14-207"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-3",
+          "id": 20886458,
+          "name": "Bancada A4B",
+          "members": [
+            "LeonardoCensi",
+            "jpcheadi",
+            "silvestrechiarinettoufscar",
+            "brunospegiorinmgomes"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-4",
+          "id": 20886646,
+          "name": "Bancada A3A",
+          "members": [
+            "LuisFelipeRVenancio",
+            "isaacrondanine"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-5",
+          "id": 20886623,
+          "name": "A2A",
+          "members": [
+            "ggoulart-pro",
+            "ThiagoBrasilUFSCar",
+            "danyykk"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-6",
+          "id": 20891320,
+          "name": "Bancada A4A",
+          "members": [
+            "1k3nj1",
+            "khrizzylee2"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-7",
+          "id": 20891380,
+          "name": "Bancada B4A",
+          "members": [
+            "Steatsos",
+            "DaviFilip"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-8",
+          "id": 20899647,
+          "name": "Bancada B1A",
+          "members": [
+            "castro-fer"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-9",
+          "id": 20900433,
+          "name": "Bancada B5A",
+          "members": [
+            "phbr13",
+            "murilo-destaole",
+            "pedro-testa-ptl"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-10",
+          "id": 20941837,
+          "name": "Bancada A3B",
+          "members": [
+            "vtorlima",
+            "renansiqueira-dev",
+            "guiLHERMAO22",
+            "gabrielosorio1918"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-11",
+          "id": 20970626,
+          "name": "Bancada A5B",
+          "members": [
+            "joaoasma",
+            "josewinterle",
+            "Luiza650"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-12",
+          "id": 20970774,
+          "name": "Bancada B3A",
+          "members": [
+            "100-nick",
+            "eduardosantos712",
+            "Guilhermeps29"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-13",
+          "id": 20975354,
+          "name": "Bancada B2A",
+          "members": [
+            "gdefaria"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-14",
+          "id": 20976050,
+          "members": [
+            "gabrielhenrique-c",
+            "pmendes5"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-15",
+          "id": 20979883,
+          "name": "Bancada B2B",
+          "members": [
+            "itzxw",
+            "rodrigbruno",
+            "vitorferracciu"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-16",
+          "id": 20997344,
+          "name": "Bancada B1B",
+          "members": [
+            "Tomiokaka",
+            "joao-terra-png",
+            "nathalymdj"
+          ],
+          "formation": "student"
+        },
+        {
+          "slug": "classroom50-group-b6ae7e8123643f15-17",
+          "id": 21092338,
+          "members": [
+            "arthurdfd",
+            "jp-paschoal",
+            "MiguelLandi"
+          ],
+          "formation": "student"
+        }
+      ]
     }
   }
 }
