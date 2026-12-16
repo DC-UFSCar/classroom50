@@ -12122,6 +12122,32 @@
               "classroom": "aoc2026s2",
               "assignment_type": "team",
               "owner": "group-3",
+              "submission": "submit/2026-11-11T18-19-29Z-5cd0745",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-3/commit/5cd0745965ce0deafe8aa356a5af713cc86a94df",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-3/releases/tag/submit%2F2026-11-11T18-19-29Z-5cd0745",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-3/compare/29dcfb5fe267bbf385a50c32e7c38a653707a0d1...5cd0745965ce0deafe8aa356a5af713cc86a94df",
+              "datetime": "2026-11-11T18:17:50Z",
+              "graded_at": "2026-11-11T18:19:55Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "LuisFelipeRVenancio",
+                "id": 198985622
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-3",
               "submission": "submit/2026-10-21T18-03-26Z-e61e8eb",
               "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-3/commit/e61e8ebe3621182d2a19de86a0ef65e4c421c9ce",
               "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-3/releases/tag/submit%2F2026-10-21T18-03-26Z-e61e8eb",
@@ -12248,6 +12274,32 @@
               "classroom": "aoc2026s2",
               "assignment_type": "team",
               "owner": "group-5",
+              "submission": "submit/2026-10-22T16-19-52Z-c2a4e3c",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-5/commit/c2a4e3cb8a25b2bf999ee4817571830d9cfffbc4",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-5/releases/tag/submit%2F2026-10-22T16-19-52Z-c2a4e3c",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-5/compare/0b07f8c5b7ab45b073b4577ba367c247c11bc22e...c2a4e3cb8a25b2bf999ee4817571830d9cfffbc4",
+              "datetime": "2026-10-22T16:19:29Z",
+              "graded_at": "2026-10-22T16:20:33Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "1k3nj1",
+                "id": 109699507
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-5",
               "submission": "submit/2026-10-21T18-24-12Z-4c365b2",
               "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-5/commit/4c365b24bea37818cad370f3687d073c9e5de6b9",
               "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-5/releases/tag/submit%2F2026-10-21T18-24-12Z-4c365b2",
@@ -12353,8 +12405,8 @@
           "owner": "group-6",
           "member_usernames": [
             "brunospegiorinmgomes",
+            "jpcheadi",
             "leonardocensi",
-            "sevla7",
             "silvestrechiarinettoufscar"
           ],
           "team_slug": "classroom50-group-ef63d9e1c2ff1b62-6",
@@ -12486,6 +12538,162 @@
           ],
           "team_slug": "classroom50-group-ef63d9e1c2ff1b62-8",
           "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-8",
+              "submission": "submit/2026-11-25T18-34-03Z-34ad462",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/commit/34ad4622082e1c849e2a6c31542ee6fecad19094",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/releases/tag/submit%2F2026-11-25T18-34-03Z-34ad462",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/compare/5fdba09a4f919dfa316d711fdee1920904faa6f3...34ad4622082e1c849e2a6c31542ee6fecad19094",
+              "datetime": "2026-11-25T18:33:28Z",
+              "graded_at": "2026-11-25T18:34:49Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "vtorlima",
+                "id": 205826417
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-8",
+              "submission": "submit/2026-11-18T16-57-10Z-99dc735",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/commit/99dc735aa22c0058a4351d7162d241678fb08aa6",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/releases/tag/submit%2F2026-11-18T16-57-10Z-99dc735",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/compare/5fdba09a4f919dfa316d711fdee1920904faa6f3...99dc735aa22c0058a4351d7162d241678fb08aa6",
+              "datetime": "2026-11-18T16:56:54Z",
+              "graded_at": "2026-11-18T16:57:35Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "vtorlima",
+                "id": 205826417
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-8",
+              "submission": "submit/2026-11-18T15-57-07Z-8d4ac7d",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/commit/8d4ac7d01711e240e27b8f2f5a775e8bf3398032",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/releases/tag/submit%2F2026-11-18T15-57-07Z-8d4ac7d",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/compare/5fdba09a4f919dfa316d711fdee1920904faa6f3...8d4ac7d01711e240e27b8f2f5a775e8bf3398032",
+              "datetime": "2026-11-18T15:56:51Z",
+              "graded_at": "2026-11-18T15:57:28Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "vtorlima",
+                "id": 205826417
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-8",
+              "submission": "submit/2026-11-11T19-30-30Z-a4f9bf8",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/commit/a4f9bf8629228cdf94a31208832589538e45443f",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/releases/tag/submit%2F2026-11-11T19-30-30Z-a4f9bf8",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/compare/5fdba09a4f919dfa316d711fdee1920904faa6f3...a4f9bf8629228cdf94a31208832589538e45443f",
+              "datetime": "2026-11-11T19:30:12Z",
+              "graded_at": "2026-11-11T19:31:03Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "vtorlima",
+                "id": 205826417
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-8",
+              "submission": "submit/2026-11-11T18-23-22Z-ef67a0c",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/commit/ef67a0cfab9e0492c1167ba748cd878878e743d6",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/releases/tag/submit%2F2026-11-11T18-23-22Z-ef67a0c",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/compare/5fdba09a4f919dfa316d711fdee1920904faa6f3...ef67a0cfab9e0492c1167ba748cd878878e743d6",
+              "datetime": "2026-11-11T18:22:55Z",
+              "graded_at": "2026-11-11T18:23:54Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "vtorlima",
+                "id": 205826417
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-8",
+              "submission": "submit/2026-11-11T17-49-24Z-3faaf08",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/commit/3faaf08d3aebe5572587577f82238eabbda09d57",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/releases/tag/submit%2F2026-11-11T17-49-24Z-3faaf08",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-8/compare/5fdba09a4f919dfa316d711fdee1920904faa6f3...3faaf08d3aebe5572587577f82238eabbda09d57",
+              "datetime": "2026-11-11T17:49:11Z",
+              "graded_at": "2026-11-11T17:49:55Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "guiLHERMAO22",
+                "id": 269740022
+              }
+            },
             {
               "schema": "classroom50/result/v1",
               "classroom": "aoc2026s2",
@@ -12658,6 +12866,58 @@
               "classroom": "aoc2026s2",
               "assignment_type": "team",
               "owner": "group-9",
+              "submission": "submit/2026-11-25T17-23-44Z-55492c2",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-9/commit/55492c210142eeccd7c498fbbc359ffa269bcc8f",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-9/releases/tag/submit%2F2026-11-25T17-23-44Z-55492c2",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-9/compare/6edecb06d8b39b6e19829c1ef4b3710ddc1c2a2c...55492c210142eeccd7c498fbbc359ffa269bcc8f",
+              "datetime": "2026-11-25T17:22:57Z",
+              "graded_at": "2026-11-25T17:24:12Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "ThiagoBrasilUFSCar",
+                "id": 269343282
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-9",
+              "submission": "submit/2026-11-25T17-19-54Z-9845c50",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-9/commit/9845c50e140a47be02659318f4e88169dab48b25",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-9/releases/tag/submit%2F2026-11-25T17-19-54Z-9845c50",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-9/compare/6edecb06d8b39b6e19829c1ef4b3710ddc1c2a2c...9845c50e140a47be02659318f4e88169dab48b25",
+              "datetime": "2026-11-25T17:19:34Z",
+              "graded_at": "2026-11-25T17:21:38Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "ThiagoBrasilUFSCar",
+                "id": 269343282
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-9",
               "submission": "submit/2026-10-21T18-21-46Z-ac0c16c",
               "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-9/commit/ac0c16c4ea171f4f2a43dc8996757e8d4317850f",
               "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-9/releases/tag/submit%2F2026-10-21T18-21-46Z-ac0c16c",
@@ -12784,6 +13044,32 @@
               "classroom": "aoc2026s2",
               "assignment_type": "team",
               "owner": "group-12",
+              "submission": "submit/2026-10-22T14-02-24Z-5f841ea",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-12/commit/5f841ea32f5599f56373c97e3083d4360ded8203",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-12/releases/tag/submit%2F2026-10-22T14-02-24Z-5f841ea",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-12/compare/cdf99c2d78331a11ed1257115f2cb261c742204d...5f841ea32f5599f56373c97e3083d4360ded8203",
+              "datetime": "2026-10-22T14:02:11Z",
+              "graded_at": "2026-10-22T14:02:52Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "FavaDaniel",
+                "id": 267449252
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-12",
               "submission": "submit/2026-10-22T13-07-24Z-524a5e3",
               "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-12/commit/524a5e30c5fdca8c7d2e87ef7ddf4627459ce1fa",
               "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-12/releases/tag/submit%2F2026-10-22T13-07-24Z-524a5e3",
@@ -12843,9 +13129,265 @@
               }
             }
           ]
+        },
+        {
+          "owner": "group-13",
+          "member_usernames": [
+            "olelis777",
+            "pedro-testa-ptl",
+            "phbr13"
+          ],
+          "team_slug": "classroom50-group-ef63d9e1c2ff1b62-13",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-13",
+              "submission": "submit/2026-10-22T14-31-27Z-3709902",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-13/commit/3709902b1ca72a001746d640ad4e1ffdb463613d",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-13/releases/tag/submit%2F2026-10-22T14-31-27Z-3709902",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-13/compare/07713ec85cc103ff0c6bc2c3020017b3b28a8fac...3709902b1ca72a001746d640ad4e1ffdb463613d",
+              "datetime": "2026-10-22T14:31:16Z",
+              "graded_at": "2026-10-22T14:31:53Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "phbr13",
+                "id": 82122652
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-14",
+          "member_usernames": [
+            "100-nick",
+            "eduardosantos712",
+            "guilhermeps29"
+          ],
+          "team_slug": "classroom50-group-ef63d9e1c2ff1b62-14",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-14",
+              "submission": "submit/2026-10-22T14-29-10Z-269a247",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-14/commit/269a247d873bb025549459cd90d81800606a3d8e",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-14/releases/tag/submit%2F2026-10-22T14-29-10Z-269a247",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-14/compare/642a2dd1df92d5caeebf81ea6e8610cdbdfa3ca3...269a247d873bb025549459cd90d81800606a3d8e",
+              "datetime": "2026-10-22T14:28:50Z",
+              "graded_at": "2026-10-22T14:29:44Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "100-nick",
+                "id": 200278211
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-15",
+          "member_usernames": [
+            "arthurlinssz",
+            "gabrielfranco9",
+            "gdefaria"
+          ],
+          "team_slug": "classroom50-group-ef63d9e1c2ff1b62-15",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-15",
+              "submission": "submit/2026-10-22T14-22-48Z-98e7b36",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-15/commit/98e7b36689f4fe62f5551106c9b05c92c801069d",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-15/releases/tag/submit%2F2026-10-22T14-22-48Z-98e7b36",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-15/compare/091cf7fc335de6925d359193157f1701642b1d7c...98e7b36689f4fe62f5551106c9b05c92c801069d",
+              "datetime": "2026-10-22T14:22:02Z",
+              "graded_at": "2026-10-22T14:44:33Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "gabrielfranco9",
+                "id": 268926770
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-16",
+          "member_usernames": [
+            "leobluex",
+            "miguelrossini19",
+            "nathalymdj"
+          ],
+          "team_slug": "classroom50-group-ef63d9e1c2ff1b62-16",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-16",
+              "submission": "submit/2026-10-22T14-39-44Z-4594bc8",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-16/commit/4594bc8836133a30c659e8e4c4fa383e70f66d84",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-16/releases/tag/submit%2F2026-10-22T14-39-44Z-4594bc8",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-16/compare/a50115b729e1170d80ab8124ce11b463078f84e8...4594bc8836133a30c659e8e4c4fa383e70f66d84",
+              "datetime": "2026-10-22T14:39:23Z",
+              "graded_at": "2026-10-22T14:47:37Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "leobluex",
+                "id": 283969635
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-17",
+          "member_usernames": [
+            "joao-terra-png",
+            "tomiokaka"
+          ],
+          "team_slug": "classroom50-group-ef63d9e1c2ff1b62-17",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-17",
+              "submission": "submit/2026-10-22T14-11-56Z-97e418d",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-17/commit/97e418d95586c3a472399c8d993dcc9d852945ae",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-17/releases/tag/submit%2F2026-10-22T14-11-56Z-97e418d",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-17/compare/39fd52059d112702cebeb7d0cee5c1bee377eec8...97e418d95586c3a472399c8d993dcc9d852945ae",
+              "datetime": "2026-10-22T14:11:36Z",
+              "graded_at": "2026-10-22T14:12:27Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "joao-terra-png",
+                "id": 268924929
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-18",
+          "member_usernames": [
+            "itzxw",
+            "rodrigbruno",
+            "vitorferracciu"
+          ],
+          "team_slug": "classroom50-group-ef63d9e1c2ff1b62-18",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-18",
+              "submission": "submit/2026-10-22T13-57-32Z-dd90a8b",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-18/commit/dd90a8b01f87aebd3e6700bf1f497275c56692e3",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-18/releases/tag/submit%2F2026-10-22T13-57-32Z-dd90a8b",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-18/compare/33bec71c9617a9552ea6b04e34f6be31733506be...dd90a8b01f87aebd3e6700bf1f497275c56692e3",
+              "datetime": "2026-10-22T13:57:19Z",
+              "graded_at": "2026-10-22T13:58:02Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "itzxw",
+                "id": 139888604
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-19",
+          "member_usernames": [
+            "natanael-pastore"
+          ],
+          "team_slug": "classroom50-group-ef63d9e1c2ff1b62-19",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-19",
+              "submission": "submit/2026-10-23T19-39-22Z-ede80be",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-19/commit/ede80be6c8cccaff130b8a6bd8de9f7646da0e1a",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-19/releases/tag/submit%2F2026-10-23T19-39-22Z-ede80be",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-group-19/compare/a89721464ccd3d60126c508ad9d8bbe271355534...ede80be6c8cccaff130b8a6bd8de9f7646da0e1a",
+              "datetime": "2026-10-23T19:38:58Z",
+              "graded_at": "2026-10-23T19:39:43Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Fibonacci",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "natanael-pastore",
+                "id": 327165704
+              }
+            }
+          ]
         }
       ],
-      "collected_at": "2026-10-22T13:54:11Z",
+      "collected_at": "2026-12-16T17:30:02Z",
       "detected": []
     },
     "riscv-multi-lbsb": {
