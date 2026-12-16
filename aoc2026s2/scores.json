@@ -13512,6 +13512,7 @@
           "owner": "group-9",
           "member_usernames": [
             "1k3nj1",
+            "iago3457",
             "khrizzylee2"
           ],
           "team_slug": "classroom50-group-ec85fcdc62070d9e-9",
@@ -13657,6 +13658,318 @@
               "classroom": "aoc2026s2",
               "assignment_type": "team",
               "owner": "group-14",
+              "submission": "submit/2026-11-25T22-06-50Z-7165f59",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/commit/7165f59be971a1ee706b74e2ecab5a8d15d4f075",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/releases/tag/submit%2F2026-11-25T22-06-50Z-7165f59",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/compare/db1af19345dd1321272ca8efb5fa85e5f712ca51...7165f59be971a1ee706b74e2ecab5a8d15d4f075",
+              "datetime": "2026-11-25T22:06:28Z",
+              "graded_at": "2026-11-25T22:07:15Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "joao-terra-png",
+                "id": 268924929
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-14",
+              "submission": "submit/2026-11-25T21-37-54Z-a0efce6",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/commit/a0efce6373cca7a8051dc5be551e895f2a31cbfa",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/releases/tag/submit%2F2026-11-25T21-37-54Z-a0efce6",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/compare/db1af19345dd1321272ca8efb5fa85e5f712ca51...a0efce6373cca7a8051dc5be551e895f2a31cbfa",
+              "datetime": "2026-11-25T21:37:43Z",
+              "graded_at": "2026-11-25T21:38:16Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "Tomiokaka",
+                "id": 107153650
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-14",
+              "submission": "submit/2026-11-25T21-31-49Z-ab6ba3c",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/commit/ab6ba3ce952b55cbce7fd9c16de6d24a2638eac5",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/releases/tag/submit%2F2026-11-25T21-31-49Z-ab6ba3c",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/compare/db1af19345dd1321272ca8efb5fa85e5f712ca51...ab6ba3ce952b55cbce7fd9c16de6d24a2638eac5",
+              "datetime": "2026-11-25T21:31:36Z",
+              "graded_at": "2026-11-25T21:33:20Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "Tomiokaka",
+                "id": 107153650
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-14",
+              "submission": "submit/2026-11-25T21-24-42Z-6969ae9",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/commit/6969ae9c11944058bca49cac42135648d361aadf",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/releases/tag/submit%2F2026-11-25T21-24-42Z-6969ae9",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/compare/db1af19345dd1321272ca8efb5fa85e5f712ca51...6969ae9c11944058bca49cac42135648d361aadf",
+              "datetime": "2026-11-25T21:24:29Z",
+              "graded_at": "2026-11-25T21:25:08Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "Tomiokaka",
+                "id": 107153650
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-14",
+              "submission": "submit/2026-11-25T21-11-16Z-eebe33e",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/commit/eebe33eb51bb7e9f986725ac52d1d6d3a061675b",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/releases/tag/submit%2F2026-11-25T21-11-16Z-eebe33e",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/compare/db1af19345dd1321272ca8efb5fa85e5f712ca51...eebe33eb51bb7e9f986725ac52d1d6d3a061675b",
+              "datetime": "2026-11-25T21:11:04Z",
+              "graded_at": "2026-11-25T21:11:36Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "Tomiokaka",
+                "id": 107153650
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-14",
+              "submission": "submit/2026-11-19T14-42-55Z-8d9c2ec",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/commit/8d9c2ecb7c2da65296291e8e9e2019edf6ea32a9",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/releases/tag/submit%2F2026-11-19T14-42-55Z-8d9c2ec",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/compare/db1af19345dd1321272ca8efb5fa85e5f712ca51...8d9c2ecb7c2da65296291e8e9e2019edf6ea32a9",
+              "datetime": "2026-11-19T14:42:34Z",
+              "graded_at": "2026-11-19T14:43:34Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "Tomiokaka",
+                "id": 107153650
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-14",
+              "submission": "submit/2026-11-19T14-40-46Z-5dda81a",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/commit/5dda81a415a9bd02b0cda9d05f541939bf328a68",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/releases/tag/submit%2F2026-11-19T14-40-46Z-5dda81a",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/compare/db1af19345dd1321272ca8efb5fa85e5f712ca51...5dda81a415a9bd02b0cda9d05f541939bf328a68",
+              "datetime": "2026-11-19T14:40:33Z",
+              "graded_at": "2026-11-19T14:41:50Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "Tomiokaka",
+                "id": 107153650
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-14",
+              "submission": "submit/2026-11-19T14-39-06Z-ee53004",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/commit/ee5300485a7870f0b7a5986f7311b6f437203ea1",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/releases/tag/submit%2F2026-11-19T14-39-06Z-ee53004",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/compare/db1af19345dd1321272ca8efb5fa85e5f712ca51...ee5300485a7870f0b7a5986f7311b6f437203ea1",
+              "datetime": "2026-11-19T14:38:51Z",
+              "graded_at": "2026-11-19T14:39:32Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "Tomiokaka",
+                "id": 107153650
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-14",
+              "submission": "submit/2026-11-19T14-34-16Z-179d772",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/commit/179d772205d54a987938fdc60e9d3a950c26c028",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/releases/tag/submit%2F2026-11-19T14-34-16Z-179d772",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/compare/db1af19345dd1321272ca8efb5fa85e5f712ca51...179d772205d54a987938fdc60e9d3a950c26c028",
+              "datetime": "2026-11-19T14:34:04Z",
+              "graded_at": "2026-11-19T14:34:40Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "Tomiokaka",
+                "id": 107153650
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-14",
+              "submission": "submit/2026-11-19T14-23-40Z-6ac031b",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/commit/6ac031bfe693c58e468ea2c7855fba42a03e6512",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/releases/tag/submit%2F2026-11-19T14-23-40Z-6ac031b",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/compare/db1af19345dd1321272ca8efb5fa85e5f712ca51...6ac031bfe693c58e468ea2c7855fba42a03e6512",
+              "datetime": "2026-11-19T14:23:25Z",
+              "graded_at": "2026-11-19T14:24:09Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "Tomiokaka",
+                "id": 107153650
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-14",
+              "submission": "submit/2026-11-19T14-03-12Z-3324e14",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/commit/3324e1436aa866af63f9873c97137111f30dddca",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/releases/tag/submit%2F2026-11-19T14-03-12Z-3324e14",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/compare/db1af19345dd1321272ca8efb5fa85e5f712ca51...3324e1436aa866af63f9873c97137111f30dddca",
+              "datetime": "2026-11-19T14:02:57Z",
+              "graded_at": "2026-11-19T14:03:57Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "Tomiokaka",
+                "id": 107153650
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-14",
+              "submission": "submit/2026-11-19T13-51-53Z-9c0cca8",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/commit/9c0cca898298a29c9b2b60d876b3abfffa53d303",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/releases/tag/submit%2F2026-11-19T13-51-53Z-9c0cca8",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/compare/db1af19345dd1321272ca8efb5fa85e5f712ca51...9c0cca898298a29c9b2b60d876b3abfffa53d303",
+              "datetime": "2026-11-19T13:51:41Z",
+              "graded_at": "2026-11-19T13:52:19Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "Tomiokaka",
+                "id": 107153650
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-14",
               "submission": "submit/2026-11-12T14-12-09Z-b7ecda5",
               "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/commit/b7ecda5960b9f1439763682ee3680bd7d70f9ca8",
               "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-14/releases/tag/submit%2F2026-11-12T14-12-09Z-b7ecda5",
@@ -13689,6 +14002,32 @@
           ],
           "team_slug": "classroom50-group-ec85fcdc62070d9e-16",
           "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-16",
+              "submission": "submit/2026-11-18T19-44-20Z-4f34442",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-16/commit/4f3444240be1ef0edc29220a3f11f5666bd50c1d",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-16/releases/tag/submit%2F2026-11-18T19-44-20Z-4f34442",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-16/compare/e6846bd38ba4ff1cb8b6dfc2c4f57488064bd7ea...4f3444240be1ef0edc29220a3f11f5666bd50c1d",
+              "datetime": "2026-11-18T19:37:27Z",
+              "graded_at": "2026-11-18T19:44:44Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "henriqueastafieff-ufscar",
+                "id": 270662820
+              }
+            },
             {
               "schema": "classroom50/result/v1",
               "classroom": "aoc2026s2",
@@ -13767,6 +14106,84 @@
               "classroom": "aoc2026s2",
               "assignment_type": "team",
               "owner": "group-18",
+              "submission": "submit/2026-12-10T13-33-23Z-2798452",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-18/commit/2798452443d45b621b84eb586160d2193d2d1933",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-18/releases/tag/submit%2F2026-12-10T13-33-23Z-2798452",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-18/compare/87e90c74c0fba0f9800cb408b9ead8f0e416ffdb...2798452443d45b621b84eb586160d2193d2d1933",
+              "datetime": "2026-12-10T13:33:06Z",
+              "graded_at": "2026-12-10T13:34:05Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "pedro-testa-ptl",
+                "id": 269562511
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-18",
+              "submission": "submit/2026-12-10T13-32-37Z-07d96f3",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-18/commit/07d96f377666fa580e63fd51426764e250f78c00",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-18/releases/tag/submit%2F2026-12-10T13-32-37Z-07d96f3",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-18/compare/87e90c74c0fba0f9800cb408b9ead8f0e416ffdb...07d96f377666fa580e63fd51426764e250f78c00",
+              "datetime": "2026-12-10T13:32:24Z",
+              "graded_at": "2026-12-10T13:33:04Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "pedro-testa-ptl",
+                "id": 269562511
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-18",
+              "submission": "submit/2026-12-03T12-32-57Z-33d494b",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-18/commit/33d494b70ee3526c184d804c14648fb5f6d2a079",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-18/releases/tag/submit%2F2026-12-03T12-32-57Z-33d494b",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-18/compare/87e90c74c0fba0f9800cb408b9ead8f0e416ffdb...33d494b70ee3526c184d804c14648fb5f6d2a079",
+              "datetime": "2026-12-03T12:32:42Z",
+              "graded_at": "2026-12-03T12:33:21Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "pedro-testa-ptl",
+                "id": 269562511
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-18",
               "submission": "submit/2026-11-12T14-46-55Z-43535ed",
               "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-18/commit/43535ed7cdfdfd7cbcfa1a88c5eef74473618f3c",
               "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-18/releases/tag/submit%2F2026-11-12T14-46-55Z-43535ed",
@@ -13815,9 +14232,469 @@
               }
             }
           ]
+        },
+        {
+          "owner": "group-1",
+          "member_usernames": [
+            "isaacrondanine",
+            "luisfelipervenancio",
+            "vinicius-daros"
+          ],
+          "team_slug": "classroom50-group-ec85fcdc62070d9e-1",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-1",
+              "submission": "submit/2026-11-18T18-26-55Z-d9f4806",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-1/commit/d9f4806454273182e799b59567dc6ccfcdd6b50e",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-1/releases/tag/submit%2F2026-11-18T18-26-55Z-d9f4806",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-1/compare/d066db622060faf3a0564a8db4f00817d9a27fc5...d9f4806454273182e799b59567dc6ccfcdd6b50e",
+              "datetime": "2026-11-18T18:26:37Z",
+              "graded_at": "2026-11-18T18:27:27Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "vinicius-daros",
+                "id": 181356917
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-3",
+          "member_usernames": [
+            "danyykk",
+            "ggoulart-pro",
+            "thiagobrasilufscar"
+          ],
+          "team_slug": "classroom50-group-ec85fcdc62070d9e-3",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-3",
+              "submission": "submit/2026-11-23T19-57-58Z-656f62f",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-3/commit/656f62f31fdf6bd4af5fb93e5374f2b6a9c77b87",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-3/releases/tag/submit%2F2026-11-23T19-57-58Z-656f62f",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-3/compare/d8a6b96813427be9c29679e47bc7ad7746ffef67...656f62f31fdf6bd4af5fb93e5374f2b6a9c77b87",
+              "datetime": "2026-11-23T19:57:38Z",
+              "graded_at": "2026-11-23T19:58:27Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "ggoulart-pro",
+                "id": 264710758
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-4",
+          "member_usernames": [
+            "joaoasma",
+            "josewinterle",
+            "luiza650"
+          ],
+          "team_slug": "classroom50-group-ec85fcdc62070d9e-4",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-4",
+              "submission": "submit/2026-11-18T18-46-41Z-7fcc40b",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-4/commit/7fcc40b2f46dfd89212e35732b1d1acbb98e436b",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-4/releases/tag/submit%2F2026-11-18T18-46-41Z-7fcc40b",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-4/compare/2b75ab120e2d4cd025aabb1aecedaf7be5e45d4f...7fcc40b2f46dfd89212e35732b1d1acbb98e436b",
+              "datetime": "2026-11-18T18:46:21Z",
+              "graded_at": "2026-11-18T18:47:05Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "joaoasma",
+                "id": 211520784
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-5",
+          "member_usernames": [
+            "arthurdfd",
+            "jp-paschoal",
+            "miguellandi"
+          ],
+          "team_slug": "classroom50-group-ec85fcdc62070d9e-5",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-5",
+              "submission": "submit/2026-11-25T17-35-14Z-131b39b",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-5/commit/131b39b043dd4e1fe381fec7c8ff30663bc1d910",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-5/releases/tag/submit%2F2026-11-25T17-35-14Z-131b39b",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-5/compare/af88da3bbc5f0a86ecd5ec80d6d9d4475251729e...131b39b043dd4e1fe381fec7c8ff30663bc1d910",
+              "datetime": "2026-11-25T17:35:02Z",
+              "graded_at": "2026-11-25T17:35:51Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "MiguelLandi",
+                "id": 212248818
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-5",
+              "submission": "submit/2026-11-25T17-31-46Z-82f4bea",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-5/commit/82f4bea8b9cea5c4e21163fb728740ce8406cf42",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-5/releases/tag/submit%2F2026-11-25T17-31-46Z-82f4bea",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-5/compare/af88da3bbc5f0a86ecd5ec80d6d9d4475251729e...82f4bea8b9cea5c4e21163fb728740ce8406cf42",
+              "datetime": "2026-11-25T17:31:10Z",
+              "graded_at": "2026-11-25T17:32:11Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "MiguelLandi",
+                "id": 212248818
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-6",
+          "member_usernames": [
+            "gabrielhenrique-c",
+            "joaopchagas491",
+            "pmendes5",
+            "rodrigoteixeira436"
+          ],
+          "team_slug": "classroom50-group-ec85fcdc62070d9e-6",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-6",
+              "submission": "submit/2026-11-20T19-00-46Z-d8a906c",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-6/commit/d8a906c46b657d9969b422cf3c7eb0a60c18619e",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-6/releases/tag/submit%2F2026-11-20T19-00-46Z-d8a906c",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-6/compare/b407195340448edde5f0d499466ac3206aa89672...d8a906c46b657d9969b422cf3c7eb0a60c18619e",
+              "datetime": "2026-11-20T19:00:31Z",
+              "graded_at": "2026-11-20T19:01:47Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "gabrielhenrique-c",
+                "id": 52293372
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-7",
+          "member_usernames": [
+            "brunospegiorinmgomes",
+            "jpcheadi",
+            "leonardocensi",
+            "silvestrechiarinettoufscar"
+          ],
+          "team_slug": "classroom50-group-ec85fcdc62070d9e-7",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-7",
+              "submission": "submit/2026-11-18T14-08-28Z-e16107f",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-7/commit/e16107f4a699eb74551776cc68f19d84f5a42788",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-7/releases/tag/submit%2F2026-11-18T14-08-28Z-e16107f",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-7/compare/41af5b289940c6f878b1032c5a965da4c597555b...e16107f4a699eb74551776cc68f19d84f5a42788",
+              "datetime": "2026-11-18T14:08:11Z",
+              "graded_at": "2026-11-18T14:09:05Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "silvestrechiarinettoufscar",
+                "id": 316797313
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-8",
+          "member_usernames": [
+            "gabrielosorio1918",
+            "renansiqueira-dev",
+            "vtorlima"
+          ],
+          "team_slug": "classroom50-group-ec85fcdc62070d9e-8",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-8",
+              "submission": "submit/2026-11-25T14-10-52Z-31c1ffd",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-8/commit/31c1ffd41bc80c7bf6794eac739be075c3fcfd68",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-8/releases/tag/submit%2F2026-11-25T14-10-52Z-31c1ffd",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-8/compare/bc99e1eb71b001aeae9940594bf54d9fd40d8623...31c1ffd41bc80c7bf6794eac739be075c3fcfd68",
+              "datetime": "2026-11-25T13:55:45Z",
+              "graded_at": "2026-11-25T14:11:19Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "vtorlima",
+                "id": 205826417
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-8",
+              "submission": "submit/2026-11-25T13-42-06Z-1221eb2",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-8/commit/1221eb23bf25775d1add8b76084ee44478d0385a",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-8/releases/tag/submit%2F2026-11-25T13-42-06Z-1221eb2",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-8/compare/bc99e1eb71b001aeae9940594bf54d9fd40d8623...1221eb23bf25775d1add8b76084ee44478d0385a",
+              "datetime": "2026-11-25T13:41:43Z",
+              "graded_at": "2026-11-25T13:42:33Z",
+              "score": 0,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": false,
+                  "score": 0,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "vtorlima",
+                "id": 205826417
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-12",
+          "member_usernames": [
+            "castro-fer",
+            "leobluex"
+          ],
+          "team_slug": "classroom50-group-ec85fcdc62070d9e-12",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-12",
+              "submission": "submit/2026-11-26T14-06-19Z-37fb078",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-12/commit/37fb0781cbd82ef014302e5725ce4f65daa221a7",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-12/releases/tag/submit%2F2026-11-26T14-06-19Z-37fb078",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-12/compare/d8aae4a6998241b1f55024ddd445dcf6b5a77492...37fb0781cbd82ef014302e5725ce4f65daa221a7",
+              "datetime": "2026-11-26T14:05:02Z",
+              "graded_at": "2026-11-26T14:06:45Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "castro-fer",
+                "id": 129780150
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-13",
+          "member_usernames": [
+            "100-nick",
+            "eduardosantos712",
+            "guilhermeps29"
+          ],
+          "team_slug": "classroom50-group-ec85fcdc62070d9e-13",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-13",
+              "submission": "submit/2026-11-17T22-18-40Z-ca7826f",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-13/commit/ca7826f82c37ff0e6d6e03e3a26cdf79238fdd38",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-13/releases/tag/submit%2F2026-11-17T22-18-40Z-ca7826f",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-13/compare/2cbc35f15dfd23607850a946c57cb6de85541d9a...ca7826f82c37ff0e6d6e03e3a26cdf79238fdd38",
+              "datetime": "2026-11-17T22:18:21Z",
+              "graded_at": "2026-11-17T22:19:08Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "100-nick",
+                "id": 200278211
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-15",
+          "member_usernames": [
+            "arthurlinssz",
+            "gabrielfranco9",
+            "gdefaria"
+          ],
+          "team_slug": "classroom50-group-ec85fcdc62070d9e-15",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-15",
+              "submission": "submit/2026-11-26T00-17-13Z-6e9cd0e",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-15/commit/6e9cd0e924098cfc6363ecdc46f7ea0c31fd5e50",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-15/releases/tag/submit%2F2026-11-26T00-17-13Z-6e9cd0e",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-15/compare/3baf2f30b8d2cd56f59d9d9b9687c414939e5a2a...6e9cd0e924098cfc6363ecdc46f7ea0c31fd5e50",
+              "datetime": "2026-11-26T00:16:56Z",
+              "graded_at": "2026-11-26T00:17:36Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "gdefaria",
+                "id": 108313823
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-19",
+          "member_usernames": [
+            "davifilip",
+            "favadaniel",
+            "steatsos"
+          ],
+          "team_slug": "classroom50-group-ec85fcdc62070d9e-19",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-19",
+              "submission": "submit/2026-11-25T22-05-00Z-c3f8502",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-19/commit/c3f8502a7bae3a024d191e5d72b409731c59e15a",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-19/releases/tag/submit%2F2026-11-25T22-05-00Z-c3f8502",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-multi-lbsb-group-19/compare/ab93bf4441cc5f2b80580722ec542ba12a1f030d...c3f8502a7bae3a024d191e5d72b409731c59e15a",
+              "datetime": "2026-11-25T22:04:45Z",
+              "graded_at": "2026-11-25T22:05:22Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test LB/SB",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "DaviFilip",
+                "id": 269562746
+              }
+            }
+          ]
         }
       ],
-      "collected_at": "2026-11-17T15:27:34Z",
+      "collected_at": "2026-12-16T17:33:05Z",
       "detected": []
     },
     "riscv-pipeline": {
