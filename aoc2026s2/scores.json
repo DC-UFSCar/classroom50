@@ -11463,9 +11463,9 @@
             "1k3nj1",
             "brunospegiorinmgomes",
             "iago3457",
+            "jpcheadi",
             "khrizzylee2",
             "leonardocensi",
-            "sevla7",
             "silvestrechiarinettoufscar"
           ],
           "team_slug": "classroom50-group-38cfb2c95ab87fd7-4",
@@ -11899,6 +11899,32 @@
               "classroom": "aoc2026s2",
               "assignment_type": "team",
               "owner": "group-12",
+              "submission": "submit/2026-11-19T14-45-51Z-6bc16ee",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-risc-v-alu-group-12/commit/6bc16eeefe1e78db63e40712446aedeb10cc65cb",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-risc-v-alu-group-12/releases/tag/submit%2F2026-11-19T14-45-51Z-6bc16ee",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-risc-v-alu-group-12/compare/2bed9330ed29e43077553852797482808d392e53...6bc16eeefe1e78db63e40712446aedeb10cc65cb",
+              "datetime": "2026-11-19T14:45:36Z",
+              "graded_at": "2026-11-19T14:46:25Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test ALU",
+                  "passed": true,
+                  "score": 10,
+                  "max-score": 10
+                }
+              ],
+              "submitted_by": {
+                "username": "Tomiokaka",
+                "id": 107153650
+              }
+            },
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-12",
               "submission": "submit/2026-09-17T14-53-57Z-cee0e98",
               "commit": "https://github.com/DC-UFSCar/aoc2026s2-risc-v-alu-group-12/commit/cee0e9881d8994032456c468f2ec441a43d50e25",
               "release": "https://github.com/DC-UFSCar/aoc2026s2-risc-v-alu-group-12/releases/tag/submit%2F2026-09-17T14-53-57Z-cee0e98",
@@ -11923,7 +11949,7 @@
           ]
         }
       ],
-      "collected_at": "2026-10-21T18:26:32Z",
+      "collected_at": "2026-12-16T17:25:12Z",
       "detected": []
     },
     "riscv-multi": {
