@@ -10184,8 +10184,8 @@
           "owner": "group-5",
           "member_usernames": [
             "brunospegiorinmgomes",
+            "jpcheadi",
             "leonardocensi",
-            "sevla7",
             "silvestrechiarinettoufscar"
           ],
           "team_slug": "classroom50-group-4f224b8d02e35579-5",
@@ -11314,7 +11314,7 @@
           ]
         }
       ],
-      "collected_at": "2026-10-21T18:17:34Z",
+      "collected_at": "2026-12-16T17:27:40Z",
       "detected": []
     },
     "risc-v-alu": {
