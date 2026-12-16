@@ -14136,6 +14136,49 @@
       ],
       "collected_at": "2026-12-10T14:08:10Z",
       "detected": []
+    },
+    "riscv-pipeline-bench": {
+      "type": "team",
+      "entries": [],
+      "collected_at": "2026-12-16T17:23:47Z",
+      "detected": [
+        {
+          "owner": "group-1",
+          "count": 2,
+          "latest_datetime": "2026-12-16T17:04:32Z",
+          "late": false,
+          "kind": "commit",
+          "member_usernames": [
+            "vtorlima"
+          ],
+          "team_slug": "classroom50-group-d63d1d4e23f6bc6a-1"
+        },
+        {
+          "owner": "group-13",
+          "count": 3,
+          "latest_datetime": "2026-12-10T14:57:24Z",
+          "late": false,
+          "kind": "commit",
+          "member_usernames": [
+            "joao-terra-png",
+            "nathalymdj",
+            "tomiokaka"
+          ],
+          "team_slug": "classroom50-group-d63d1d4e23f6bc6a-13"
+        },
+        {
+          "owner": "group-6",
+          "count": 4,
+          "latest_datetime": "2026-12-15T19:44:56Z",
+          "late": false,
+          "kind": "commit",
+          "member_usernames": [
+            "1k3nj1",
+            "khrizzylee2"
+          ],
+          "team_slug": "classroom50-group-d63d1d4e23f6bc6a-6"
+        }
+      ]
     }
   }
 }
