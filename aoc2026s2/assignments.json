@@ -281,7 +281,7 @@
         "repo": "riscv-multi-lbsb",
         "branch": "main"
       },
-      "max_group_size": 4,
+      "max_group_size": 5,
       "team_formation": "student",
       "runtime": {
         "apt": [
