@@ -15753,7 +15753,7 @@
     "riscv-pipeline-bench": {
       "type": "team",
       "entries": [],
-      "collected_at": "2026-12-17T18:13:56Z",
+      "collected_at": "2026-12-18T13:29:38Z",
       "detected": [
         {
           "owner": "group-1",
@@ -15770,11 +15770,12 @@
         },
         {
           "owner": "group-10",
-          "count": 1,
-          "latest_datetime": "2026-12-17T15:08:37Z",
+          "count": 5,
+          "latest_datetime": "2026-12-18T02:13:08Z",
           "late": false,
           "kind": "commit",
           "member_usernames": [
+            "murilo-destaole",
             "olelis777",
             "pedro-testa-ptl",
             "phbr13"
@@ -15808,6 +15809,30 @@
           "team_slug": "classroom50-group-d63d1d4e23f6bc6a-13"
         },
         {
+          "owner": "group-15",
+          "count": 1,
+          "latest_datetime": "2026-12-17T20:32:28Z",
+          "late": false,
+          "kind": "commit",
+          "member_usernames": [
+            "jpcheadi",
+            "leonardocensi",
+            "silvestrechiarinettoufscar"
+          ],
+          "team_slug": "classroom50-group-d63d1d4e23f6bc6a-15"
+        },
+        {
+          "owner": "group-17",
+          "count": 1,
+          "latest_datetime": "2026-12-17T19:36:56Z",
+          "late": false,
+          "kind": "commit",
+          "member_usernames": [
+            "gdefaria"
+          ],
+          "team_slug": "classroom50-group-d63d1d4e23f6bc6a-17"
+        },
+        {
           "owner": "group-3",
           "count": 1,
           "latest_datetime": "2026-12-17T15:13:28Z",
@@ -15821,9 +15846,22 @@
           "team_slug": "classroom50-group-d63d1d4e23f6bc6a-3"
         },
         {
+          "owner": "group-5",
+          "count": 1,
+          "latest_datetime": "2026-12-18T06:21:13Z",
+          "late": false,
+          "kind": "commit",
+          "member_usernames": [
+            "beatriz-kwok",
+            "felipebp14-207",
+            "ggcisabela"
+          ],
+          "team_slug": "classroom50-group-d63d1d4e23f6bc6a-5"
+        },
+        {
           "owner": "group-6",
-          "count": 6,
-          "latest_datetime": "2026-12-17T16:45:40Z",
+          "count": 11,
+          "latest_datetime": "2026-12-17T20:52:12Z",
           "late": false,
           "kind": "commit",
           "member_usernames": [
@@ -15835,8 +15873,8 @@
         },
         {
           "owner": "group-7",
-          "count": 1,
-          "latest_datetime": "2026-12-16T19:36:38Z",
+          "count": 3,
+          "latest_datetime": "2026-12-17T19:58:44Z",
           "late": false,
           "kind": "commit",
           "member_usernames": [
