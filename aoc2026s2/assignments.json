@@ -363,8 +363,7 @@
       "max_group_size": 4,
       "team_formation": "student",
       "grading": {
-        "mode": "manual",
-        "max_points": 100
+        "mode": "off"
       }
     }
   ]
