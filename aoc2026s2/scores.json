@@ -15753,7 +15753,7 @@
     "riscv-pipeline-bench": {
       "type": "team",
       "entries": [],
-      "collected_at": "2026-12-18T13:29:38Z",
+      "collected_at": "2026-12-21T14:20:17Z",
       "detected": [
         {
           "owner": "group-1",
@@ -15796,9 +15796,22 @@
           "team_slug": "classroom50-group-d63d1d4e23f6bc6a-11"
         },
         {
+          "owner": "group-12",
+          "count": 1,
+          "latest_datetime": "2026-12-19T00:44:15Z",
+          "late": false,
+          "kind": "commit",
+          "member_usernames": [
+            "100-nick",
+            "eduardosantos712",
+            "guilhermeps29"
+          ],
+          "team_slug": "classroom50-group-d63d1d4e23f6bc6a-12"
+        },
+        {
           "owner": "group-13",
-          "count": 3,
-          "latest_datetime": "2026-12-10T14:57:24Z",
+          "count": 9,
+          "latest_datetime": "2026-12-18T14:29:53Z",
           "late": false,
           "kind": "commit",
           "member_usernames": [
@@ -15807,6 +15820,19 @@
             "tomiokaka"
           ],
           "team_slug": "classroom50-group-d63d1d4e23f6bc6a-13"
+        },
+        {
+          "owner": "group-14",
+          "count": 2,
+          "latest_datetime": "2026-12-19T02:26:41Z",
+          "late": false,
+          "kind": "commit",
+          "member_usernames": [
+            "arthurdfd",
+            "jp-paschoal",
+            "miguellandi"
+          ],
+          "team_slug": "classroom50-group-d63d1d4e23f6bc6a-14"
         },
         {
           "owner": "group-15",
@@ -15822,6 +15848,18 @@
           "team_slug": "classroom50-group-d63d1d4e23f6bc6a-15"
         },
         {
+          "owner": "group-16",
+          "count": 2,
+          "latest_datetime": "2026-12-18T20:41:00Z",
+          "late": false,
+          "kind": "commit",
+          "member_usernames": [
+            "gabrielhenrique-c",
+            "pmendes5"
+          ],
+          "team_slug": "classroom50-group-d63d1d4e23f6bc6a-16"
+        },
+        {
           "owner": "group-17",
           "count": 1,
           "latest_datetime": "2026-12-17T19:36:56Z",
@@ -15831,6 +15869,19 @@
             "gdefaria"
           ],
           "team_slug": "classroom50-group-d63d1d4e23f6bc6a-17"
+        },
+        {
+          "owner": "group-18",
+          "count": 10,
+          "latest_datetime": "2026-12-19T02:57:50Z",
+          "late": false,
+          "kind": "commit",
+          "member_usernames": [
+            "itzxw",
+            "rodrigbruno",
+            "vitorferracciu"
+          ],
+          "team_slug": "classroom50-group-d63d1d4e23f6bc6a-18"
         },
         {
           "owner": "group-3",
@@ -15847,8 +15898,8 @@
         },
         {
           "owner": "group-5",
-          "count": 1,
-          "latest_datetime": "2026-12-18T06:21:13Z",
+          "count": 3,
+          "latest_datetime": "2026-12-19T02:32:42Z",
           "late": false,
           "kind": "commit",
           "member_usernames": [
@@ -15860,8 +15911,8 @@
         },
         {
           "owner": "group-6",
-          "count": 11,
-          "latest_datetime": "2026-12-17T20:52:12Z",
+          "count": 13,
+          "latest_datetime": "2026-12-18T17:52:16Z",
           "late": false,
           "kind": "commit",
           "member_usernames": [
@@ -15883,6 +15934,19 @@
             "tho-hen"
           ],
           "team_slug": "classroom50-group-d63d1d4e23f6bc6a-7"
+        },
+        {
+          "owner": "group-8",
+          "count": 5,
+          "latest_datetime": "2026-12-19T02:25:25Z",
+          "late": false,
+          "kind": "commit",
+          "member_usernames": [
+            "bnccrs",
+            "henriqueastafieff-ufscar",
+            "joao-ufscar3"
+          ],
+          "team_slug": "classroom50-group-d63d1d4e23f6bc6a-8"
         }
       ]
     }
