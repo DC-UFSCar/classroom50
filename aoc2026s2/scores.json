@@ -15420,7 +15420,8 @@
           "member_usernames": [
             "gabrielhenrique-c",
             "joaopchagas491",
-            "pmendes5"
+            "pmendes5",
+            "rodrigoteixeira436"
           ],
           "team_slug": "classroom50-group-b6ae7e8123643f15-14",
           "submissions": [
@@ -15745,9 +15746,117 @@
               }
             }
           ]
+        },
+        {
+          "owner": "group-13",
+          "member_usernames": [
+            "gdefaria"
+          ],
+          "team_slug": "classroom50-group-b6ae7e8123643f15-13",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-13",
+              "submission": "submit/2026-12-17T14-55-55Z-f355016",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-pipeline-group-13/commit/f3550165808f7f309290598f9d75a3be9894824b",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-pipeline-group-13/releases/tag/submit%2F2026-12-17T14-55-55Z-f355016",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-pipeline-group-13/compare/77d79ad68ab73fcbfec6247b25e296aa97a3c24c...f3550165808f7f309290598f9d75a3be9894824b",
+              "datetime": "2026-12-17T14:55:39Z",
+              "graded_at": "2026-12-17T14:56:23Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test base",
+                  "passed": true,
+                  "score": 1,
+                  "max-score": 1
+                },
+                {
+                  "test-name": "Test forward",
+                  "passed": true,
+                  "score": 3,
+                  "max-score": 3
+                },
+                {
+                  "test-name": "Test stall",
+                  "passed": true,
+                  "score": 3,
+                  "max-score": 3
+                },
+                {
+                  "test-name": "Test flush",
+                  "passed": true,
+                  "score": 3,
+                  "max-score": 3
+                }
+              ],
+              "submitted_by": {
+                "username": "gdefaria",
+                "id": 108313823
+              }
+            }
+          ]
+        },
+        {
+          "owner": "group-18",
+          "member_usernames": [
+            "bnccrs",
+            "henriqueastafieff-ufscar",
+            "joao-ufscar3"
+          ],
+          "team_slug": "classroom50-group-b6ae7e8123643f15-18",
+          "submissions": [
+            {
+              "schema": "classroom50/result/v1",
+              "classroom": "aoc2026s2",
+              "assignment_type": "team",
+              "owner": "group-18",
+              "submission": "submit/2026-12-18T18-58-07Z-e3562ec",
+              "commit": "https://github.com/DC-UFSCar/aoc2026s2-riscv-pipeline-group-18/commit/e3562ecfb2586a46dc8f68c81ba427fba43ac9fe",
+              "release": "https://github.com/DC-UFSCar/aoc2026s2-riscv-pipeline-group-18/releases/tag/submit%2F2026-12-18T18-58-07Z-e3562ec",
+              "review": "https://github.com/DC-UFSCar/aoc2026s2-riscv-pipeline-group-18/compare/b8b75097f4d85d094d7d6d198aa827face11fa57...e3562ecfb2586a46dc8f68c81ba427fba43ac9fe",
+              "datetime": "2026-12-18T18:57:48Z",
+              "graded_at": "2026-12-18T18:58:36Z",
+              "score": 10,
+              "max-score": 10,
+              "tests": [
+                {
+                  "test-name": "Test base",
+                  "passed": true,
+                  "score": 1,
+                  "max-score": 1
+                },
+                {
+                  "test-name": "Test forward",
+                  "passed": true,
+                  "score": 3,
+                  "max-score": 3
+                },
+                {
+                  "test-name": "Test stall",
+                  "passed": true,
+                  "score": 3,
+                  "max-score": 3
+                },
+                {
+                  "test-name": "Test flush",
+                  "passed": true,
+                  "score": 3,
+                  "max-score": 3
+                }
+              ],
+              "submitted_by": {
+                "username": "henriqueastafieff-ufscar",
+                "id": 270662820
+              }
+            }
+          ]
         }
       ],
-      "collected_at": "2026-12-16T17:34:56Z",
+      "collected_at": "2026-12-22T16:58:38Z",
       "detected": []
     },
     "riscv-pipeline-bench": {
